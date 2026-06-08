@@ -1,0 +1,6 @@
+[package]
+name = "si-spectral-gap"
+version = "0.1.0"
+edition = "2021"
+description = "Spectral gap of fleet Laplacian predicts convergence speed and mixing time"
+license = "MIT"
